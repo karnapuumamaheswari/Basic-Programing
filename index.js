@@ -7,5 +7,12 @@ function isPrime(num) {
     return true;
 }
 
+function evenOdd(num) {
+    return num % 2 === 0;
+}
+
 console.log(isPrime(7)); 
 console.log(isPrime(10)); 
+console.log(evenOdd(4));
+console.log(evenOdd(7));
+
